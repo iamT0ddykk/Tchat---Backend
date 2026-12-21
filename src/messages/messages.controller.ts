@@ -24,6 +24,11 @@ export class MessagesController {
     return this.messageService.findAll();
   }
 
+  @Get('count')
+  countAll() {
+    return this.messageService.count();
+  }
+
   @Delete(':id')
   delete(@Param('id', ParseIntPipe) id: number) {
     return this.messageService.delete(id);

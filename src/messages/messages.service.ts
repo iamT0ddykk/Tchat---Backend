@@ -22,6 +22,10 @@ export class MessageService {
     return await this.messageRepository.find();
   }
 
+  async count() {
+    return await this.messageRepository.count();
+  }
+
   async findOne(id: number) {
     return await this.messageRepository.find({
       where: {

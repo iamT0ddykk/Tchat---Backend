@@ -11,6 +11,9 @@ Content-Type: application/json
 ### ver todas as mensagens
 GET http://localhost:3000/messages
 
+### ver todas as mensagens
+GET http://localhost:3000/messages/count
+
 
 ### DELETE
 DELETE  http://localhost:3000/messages/1
