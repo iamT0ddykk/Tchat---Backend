@@ -1,4 +1,5 @@
-
+@msgId = 1
+###
 GET http://localhost:3000
 ### Postar uma mensagem
 POST http://localhost:3000/messages
@@ -13,6 +14,9 @@ GET http://localhost:3000/messages
 
 ### ver todas as mensagens
 GET http://localhost:3000/messages/count
+
+### ver uma
+GET http://localhost:3000/messages/1
 
 
 ### DELETE
